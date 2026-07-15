@@ -71,5 +71,5 @@ CareerPath's backend handles authentication, job postings, applications (includi
 
 ## Live Demo
 
-- **API:** _add your deployed Render URL here_
-- **Frontend:** _add your deployed Vercel URL here_
+- **API:** https://job-portal-backend-poyk.onrender.com
+- **Frontend:** https://job-portal-frontend-nine-beta.vercel.app
